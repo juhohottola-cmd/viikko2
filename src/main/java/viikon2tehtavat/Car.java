@@ -25,4 +25,11 @@ public class Car {
     public int getSpeed() {
         return speed;
     }
+    public void setBrand(String brand) {
+        this.brand = brand;
+    }
+    public void setModel(String model) {
+        this.model = model;
+    }
+
 }

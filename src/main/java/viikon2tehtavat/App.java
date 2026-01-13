@@ -35,10 +35,10 @@ public class App
                     case 2:
                         System.out.print("Anna uusi auton merkki: ");
                         String newBrand = sc.nextLine();
+                        newCar.setBrand(newBrand);
                         System.out.print("Anna uusi auton malli: ");
                         String newModel = sc.nextLine();
-                        int speed = 0;
-                        newCar = new Car(newBrand, newModel, speed);
+                        newCar.setModel(newModel);
                         break;
                     case 1:
                         newCar.printSpecs();
@@ -57,7 +57,7 @@ public class App
                         System.out.print("Kuinka monta km/h haluat hidastaa? ");
                         int lowSpeed = Integer.parseInt(sc.nextLine());
                         if(lowSpeed < 0) {
-                            System.out.print("Nopeuden täytyy olla positiivinen luku" + "\n");
+                            System.out.print("Nopeuden täytyy olla positiivinen luku." + "\n");
                         }
                         else {
                         newCar.accelerate(newCar.getSpeed() - lowSpeed);
