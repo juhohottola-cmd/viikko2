@@ -1,0 +1,15 @@
+{
+  "java.configuration.runtimes": [
+    {
+      "name": "JavaSE-25",
+      "path": "C:/Program Files/Eclipse Adoptium/jdk-25.0.1.8-hotspot"
+    }
+  ],
+  "maven.executable.path": "C:/Olio-ohjelmointi/Työkalut/apache-maven-3.9.12-bin/apache-maven-3.9.12/bin/mvn.cmd",
+  "java.project.referencedLibraries": [
+    "lib/**/*.jar"
+  ]
+}
+{
+    "java.configuration.updateBuildConfiguration": "interactive"
+}
