@@ -47,7 +47,7 @@ public class App
                         System.out.print("Kuinka monta km/h haluat kiihdyttää? ");
                         int newSpeed = Integer.parseInt(sc.nextLine());
                         if(newSpeed < 0) {
-                            System.out.print("Nopeuden täytyy olla positiivinen luku" + "\n");
+                            System.out.println("Nopeuden täytyy olla positiivinen luku.");
                         }
                         else {
                         newCar.accelerate(newCar.getSpeed() + newSpeed);
@@ -57,7 +57,7 @@ public class App
                         System.out.print("Kuinka monta km/h haluat hidastaa? ");
                         int lowSpeed = Integer.parseInt(sc.nextLine());
                         if(lowSpeed < 0) {
-                            System.out.print("Nopeuden täytyy olla positiivinen luku." + "\n");
+                            System.out.println("Nopeuden täytyy olla positiivinen luku.");
                         }
                         else {
                         newCar.accelerate(newCar.getSpeed() - lowSpeed);
